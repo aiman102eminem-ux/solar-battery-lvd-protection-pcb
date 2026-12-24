@@ -1,0 +1,14 @@
+Designator,Quantity,Value,Footprint,Manufacturer_MPN,LCSC_Part,Description,Local_Sourcing_Substitute
+J_BAT,1,BAT_IN_12_24V,TerminalBlock_1x02_P7.62mm,"MKDS-3/2-7,62",C19197,20A Battery Input Terminal,2P 7.62mm High-Current Terminal
+F1,1,ATO_20A,Fuseholder_Blade_ATO,01780001Z,C131426,Automotive Blade Fuse Holder,ATO Blade Fuse Holder
+D_TVS,1,SMBJ30A,DO-201AD_P10.16mm,1.5KE33A,C113462,600W Transient Surge Suppressor,1.5KE33A DO-201AD
+U_REG,1,LM78L05,TO-92-3,LM78L05ACZ,C43116,5.0V Precision Reference Rail,78L05 TO-92
+C1,1,100nF,C_Disc_P5.08mm,CC0805KRX7R9BB104,C49678,Reference Decoupling Cap,100nF Ceramic
+U1,1,LM393N,DIP-8_W7.62mm,LM393P,C7950,Dual Differential Comparator,LM393 DIP-8
+RV1,1,50k_LVD,Trimpot_Bourns_3296W,3296W-1-503LF,C118678,LVD Trip Threshold Trimpot,3296W 50k Multiturn
+R_HYST,1,220k,Axial_DIN0207_P7.62mm,MFR-25FBF52-220K,C25900,Positive Hysteresis Feedback,220k 1% THT
+R_PU,1,4.7k,Axial_DIN0207_P7.62mm,CFR-25JB-52-4K7,C25879,Comparator Open-Collector Pull-Up,4.7k 1/4W
+J_NTC,1,NTC_10K,PinHeader_1x02_P2.54mm,B2B-XH-A,C157993,External Battery Pack NTC Probe,2P XH2.54 Header
+Q1,1,IRFZ44N,TO-220-3_Vertical,IRFZ44NPBF,C2560,55V 49A Low-Rds(on) Power MOSFET,IRFZ44N / IRF3205 TO-220
+Q2,1,IRFZ44N,TO-220-3_Vertical,IRFZ44NPBF,C2560,Parallel Load Disconnect MOSFET,IRFZ44N / IRF3205 TO-220
+J_LOAD,1,DC_LOAD_OUT,TerminalBlock_1x02_P7.62mm,"MKDS-3/2-7,62",C19197,Protected 20A DC Load Output,2P 7.62mm Terminal

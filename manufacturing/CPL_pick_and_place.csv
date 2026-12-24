@@ -1,0 +1,14 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+J_BAT,BAT_IN_12_24V,TerminalBlock_1x02_P7.62mm,11.00mm,31.00mm,90.0,Top
+F1,ATO_20A,Fuseholder_Blade_ATO,24.00mm,49.00mm,0.0,Top
+D_TVS,SMBJ30A,DO-201AD_P10.16mm,24.00mm,36.00mm,0.0,Top
+U_REG,LM78L05,TO-92-3,26.00mm,21.00mm,0.0,Top
+C1,100nF,C_Disc_P5.08mm,26.00mm,13.00mm,0.0,Top
+U1,LM393N,DIP-8_W7.62mm,43.00mm,28.00mm,0.0,Top
+RV1,50k_LVD,Trimpot_Bourns_3296W,43.00mm,46.00mm,0.0,Top
+R_HYST,220k,Axial_DIN0207_P7.62mm,43.00mm,13.00mm,0.0,Top
+R_PU,4.7k,Axial_DIN0207_P7.62mm,55.00mm,20.00mm,90.0,Top
+J_NTC,NTC_10K,PinHeader_1x02_P2.54mm,55.00mm,46.00mm,0.0,Top
+Q1,IRFZ44N,TO-220-3_Vertical,63.00mm,24.00mm,90.0,Top
+Q2,IRFZ44N,TO-220-3_Vertical,63.00mm,39.00mm,90.0,Top
+J_LOAD,DC_LOAD_OUT,TerminalBlock_1x02_P7.62mm,73.50mm,31.00mm,90.0,Top

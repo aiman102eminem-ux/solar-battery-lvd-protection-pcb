@@ -1,0 +1,24 @@
+* Solar Battery Hysteretic LVD Sweep (10.5V -> 13.8V -> 10.5V)
+Vbat vbat 0 PWL(0 13.5  40m 10.6  80m 13.6)
+Vref vref 0 DC 2.50
+
+* Resistive divider + positive feedback hysteresis resistor
+R1 vbat vsense 38.2k
+R2 vsense 0 10.0k
+Rhyst vsense vgate 185k
+Rpu vbat vgate 4.7k
+
+* Behavioral open-collector LM393 comparator + IRFZ44N load switch
+Bcomp vgate_int 0 V = (v(vsense) > v(vref)) ? 12.0 : 0.05
+Rg vgate_int vgate 50
+Vmeas vbat n_load DC 0
+Rload n_load drain 6.0
+Ssw drain 0 vgate 0 SWMOD
+.model SWMOD SW(Vt=3.5 Vh=0.2 Ron=0.015 Roff=1e6)
+
+.control
+tran 0.2m 80m
+wrdata simulation/.ngspice_wrdata.tmp v(vbat) v(vsense) v(vgate) i(Vmeas)
+quit
+.endc
+.end
